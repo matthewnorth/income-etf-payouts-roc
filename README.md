@@ -44,9 +44,20 @@ Rows by source: issuer page 3,416, 19(a) notice 2,111, issuer notice 904.
 - **Six-month delay.** The newest payouts are held back; this release stops at 2026-06-11.
 - **Corrections:** if you find an error, write to us through https://derivativeincomeetfs.com/contact.
 
+## Where the figures come from, and removal requests
+
+The payout amounts, dates and return-of-capital percentages are facts the funds themselves publish, in their
+distribution announcements and the Section 19(a) notices they are required to make public. Each row names its
+source and, where we have one, links to the issuer's own document. Credit for those figures belongs to the issuing
+funds. The license below covers our compilation (the selection, arrangement, cleaning and column definitions); it
+does not claim any right in the issuers' figures themselves.
+
+If you are an issuer or rights holder and want any data removed or corrected, write to us through
+https://derivativeincomeetfs.com/contact and we will act on it promptly, including in future releases.
+
 ## License and credit
 
-Released under Creative Commons Attribution 4.0 (CC BY 4.0). You may share and adapt it, including commercially,
+Our compilation is released under Creative Commons Attribution 4.0 (CC BY 4.0). You may share and adapt it, including commercially,
 if you give credit. Suggested credit (or cite the DOI above): "Source: Derivative Income ETFs (derivativeincomeetfs.com), compiled from
 issuer distribution pages and Section 19(a) notices."
 

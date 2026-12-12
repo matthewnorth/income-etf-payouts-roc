@@ -3,3 +3,7 @@ https://creativecommons.org/licenses/by/4.0/legalcode
 
 Copyright 2026 Aseity Research (Derivative Income ETFs, derivativeincomeetfs.com).
 Credit: "Source: Derivative Income ETFs (derivativeincomeetfs.com)".
+
+Scope: this license covers the compilation (selection, arrangement, cleaning and column definitions).
+The payout figures are facts published by the issuing funds; no right in them is claimed.
+Removal or correction requests: https://derivativeincomeetfs.com/contact
